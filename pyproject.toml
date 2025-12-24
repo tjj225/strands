@@ -1,0 +1,12 @@
+[project]
+name = "strands"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apple-foundation-models>=0.2.2",
+    "mlx-lm>=0.29.1",
+    "strands-agents>=1.19.0",
+    "strands-agents-tools>=0.2.18",
+]
